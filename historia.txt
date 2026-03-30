@@ -4,4 +4,8 @@ Capítulo 1: El comienzo
 =======================
 Abrió la terminal y todo comenzó.
 
--> [Línea temporal a completar por el autor] <-
+Capítulo Alternativo: El Sendero Oscuro
+=======================================
+Desvió su camino hacia una rama oscura para escribir sin reglas.
+
+-> El fin de la historia alternativa <-
